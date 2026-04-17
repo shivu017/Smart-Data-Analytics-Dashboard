@@ -1,7 +1,4 @@
 # Smart-Data-Analytics-Dashboard
-
-# Smart Data Analytics Dashboard
-
 ## 📊 Overview
 This project performs data analysis using Python.
 
